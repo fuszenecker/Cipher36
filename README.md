@@ -90,12 +90,8 @@ knows or guesses that value can print the same pages.
 
 ## Building
 
-The projects target .NET 6, which is out of support. They build and run with a newer SDK if you allow
-it to use a newer runtime:
-
-```bash
-export DOTNET_ROLL_FORWARD=Major
-```
+Both programs target .NET 10. Install the [.NET SDK](https://dotnet.microsoft.com/download), then use
+`dotnet run` as shown above.
 
 ## License
 
